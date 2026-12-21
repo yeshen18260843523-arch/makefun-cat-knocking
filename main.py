@@ -36,7 +36,7 @@ class GravityAudit:
 
 
 def stamp_the_report(finding):
-    """Write the entry where the judge expects it, with a local fallback."""
+    """File the finding in /output when possible, locally otherwise."""
     try:
         folder = Path("/output")
         folder.mkdir(parents=True, exist_ok=True)
